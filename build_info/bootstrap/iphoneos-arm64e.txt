@@ -21,7 +21,7 @@ findutils==4.9.0-1
 gpgv==2.4.5
 grep==3.11-1
 havoc-keyring==2022.06.03
-launchctl==1:1.2.0-1
+launchctl==1:1.2.0-2
 libapt-pkg6.0==2.9.4-3
 libassuan0==2.5.7
 libcrypt2==4.4.36
